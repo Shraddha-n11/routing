@@ -7,7 +7,10 @@ import { UserDashboardComponent } from './components/user-dashboard/user-dashboa
 import { ProductDashboardComponent } from './components/product-dashboard/product-dashboard.component';
 import { NavbarComponent } from './components/navbar/navbar.component';
 import { ProductsFairsComponent } from './components/products-fairs/products-fairs.component';
-import {AppRoutingModule} from './app-routing.module'
+import {AppRoutingModule} from './app-routing.module';
+import { SignUpComponent } from './components/sign-up/sign-up.component'
+import { FormsModule } from '@angular/forms';
+
 
 
 @NgModule({
@@ -17,11 +20,13 @@ import {AppRoutingModule} from './app-routing.module'
     UserDashboardComponent,
     ProductDashboardComponent,
     NavbarComponent,
-    ProductsFairsComponent
+    ProductsFairsComponent,
+    SignUpComponent
   ],
   imports: [
     BrowserModule,
-    AppRoutingModule
+    AppRoutingModule,
+    FormsModule
   ],
   providers: [],
   bootstrap: [AppComponent]

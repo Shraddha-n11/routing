@@ -5,6 +5,8 @@ import { NavbarComponent } from './components/navbar/navbar.component';
 import { ProductsFairsComponent } from './components/products-fairs/products-fairs.component';
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
+import { SignUpComponent } from './components/sign-up/sign-up.component'
+
 
 const route : Routes=[
     {
@@ -31,6 +33,11 @@ const route : Routes=[
      {
         path:'fairs', // BASE_URL/navbar
         component: ProductsFairsComponent 
+    },
+
+    {
+        path:'sign-up', // BASE_URL/sign-up
+        component: SignUpComponent 
     }
 ]
 

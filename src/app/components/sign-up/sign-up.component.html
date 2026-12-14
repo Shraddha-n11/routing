@@ -1,0 +1,39 @@
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-6 offset-3">
+            <div class="card">
+                <h2 class="text-center alert alert-info">SignUp Form</h2>
+                <div class="card-body">
+                    <form #SignupForm="ngForm">
+                        <div class="form-group">
+                            <label for="userName">UserName <sup>*</sup></label>
+                            <input type="text" class="form-control" placeholder="userName is required" name="userName" id="userName" ngModule required
+                            #userName="ngModel" ngModel required minlength="6" pattern="[a-zA-Z]+">
+                            <p class="text-danger" *ngIf="userName.touched && userName.hasError('required')">Username is required</p>
+                            <div *ngIf="userName.dirty">
+                                <p class="text-danger" *ngIf="userName.hasError('pattern')">Invalid username</p>
+                               <p class="text-danger" *ngIf="userName.hasError('minlength')">Username should be minimum 6 characters</p>
+                                <p class="text-success" *ngIf="userName.valid && userName.touched">Username is valid</p>
+          </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email  <sup>*</sup></label>
+                            <input ttype="text" class="form-control" placeholder="Email is required" name="email" id="email" ngModule required
+                            #email="ngModel" pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$" ngModel required>
+                            <p class="text-danger" *ngIf="email.touched && email.hasError('required')">Email is required</p>
+                            <div *ngIf="email.dirty">
+                                <p class="text-danger" *ngIf="email.hasError('pattern')">Invalid email</p>
+                               <p class="text-danger" *ngIf="email.hasError('minlength')">Email should be minimum 6 characters</p>
+                                <p class="text-success" *ngIf="email.valid && email.touched">Email is valid</p>
+          </div>
+                        </div>
+                    </form>
+                    <div class="text-center">
+                        <button type="submit" class="btn btn-primary" [disabled]="SignupForm.invalid">Submit</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
